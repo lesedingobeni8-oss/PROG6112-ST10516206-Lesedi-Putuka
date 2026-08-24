@@ -55,7 +55,7 @@ JUnit 5 tests cover:
 
 1. Open NetBeans.
 2. Select File > Open Project.
-3. Select the `MediCareHospitalAdmissionSystem` folder.
+3. Select the `HospitalSystem` folder.
 4. Make sure Maven has loaded the project.
 5. Right-click the project and choose Run.
 6. Select `Main` as the main class if NetBeans asks.
